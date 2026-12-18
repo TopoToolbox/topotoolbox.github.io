@@ -10,6 +10,7 @@ your desired language.
 
 * `MATLAB <https://github.com/TopoToolbox/topotoolbox3>`_
 * `Python <https://topotoolbox.github.io/pytopotoolbox>`_
+* `R <https://topotoolbox.github.io/topotoolboxr/index.html>`_
 
 To see examples of TopoToolbox in action, check out our `gallery
 <https://topotoolbox.github.io/gallery>`_. If you have a cool
